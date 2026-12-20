@@ -14,6 +14,9 @@ on:
 jobs:
   pack-and-publish:
     runs-on: windows-latest
+    permissions:
+      id-token: write
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -53,13 +56,19 @@ jobs:
           PACKAGE_VERSION: ${{ steps.ver.outputs.version }}
         run: ./scripts/publish-nuget.ps1 -Version "$env:PACKAGE_VERSION" -DryRun
 
+      - name: NuGet Login (Trusted Publishing / OIDC)
+        id: nugetlogin
+        uses: NuGet/login@v1
+        with:
+          user: BhavikSampat
+
       - name: Push to nuget.org
         shell: pwsh
         env:
-          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+          NUGET_API_KEY: ${{ steps.nugetlogin.outputs.NUGET_API_KEY }}
         run: |
           if ([string]::IsNullOrWhiteSpace($env:NUGET_API_KEY)) {
-            throw "Repository secret NUGET_API_KEY is not configured."
+            throw "NuGet/login did not return a temporary API key."
           }
           dotnet nuget push ".\artifacts\release-nupkg\*.nupkg" `
             --api-key "$env:NUGET_API_KEY" `
