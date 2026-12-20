@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.BackgroundJobs\MultiTenantSaas.BackgroundJobs.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Caching\MultiTenantSaas.Caching.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.ControlPlane\MultiTenantSaas.ControlPlane.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.EntityFrameworkCore\MultiTenantSaas.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Observability\MultiTenantSaas.Observability.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="coverlet.collector" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>

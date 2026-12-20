@@ -1,0 +1,31 @@
+# .NET build & IDE artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+!demos/artifacts/reports/*.log
+artifacts/nupkg/
+artifacts/release-nupkg/
+TestResults/
+BenchmarkDotNet.Artifacts/
+
+# Runtime demo SQLite databases & local dev anchor files (auto-created & re-seeded)
+*.db
+*.db-wal
+*.db-shm
+audit-anchor.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Explicitly preserve the frozen demo NuGet feed & verification reports
+!demos/local-feed/
+!demos/local-feed/*.nupkg
+!demos/local-feed/package-manifest.json
+!demos/artifacts/
+!demos/artifacts/reports/
+!demos/artifacts/reports/*

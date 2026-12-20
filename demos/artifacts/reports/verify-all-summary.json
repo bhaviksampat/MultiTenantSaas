@@ -1,0 +1,49 @@
+﻿{
+    "startedAtUtc":  "2026-12-19T22:30:49.6551436+00:00",
+    "packageFeedVersion":  "1.0.2-demo.1",
+    "steps":  [
+                  {
+                      "name":  "Verify Package Integrity (9 SHA-256 hashes + lock files + 0 src/cross-demo refs)",
+                      "status":  "PASSED",
+                      "durationSeconds":  0.62
+                  },
+                  {
+                      "name":  "Build \u0026 Test Core Framework Solution (69 tests)",
+                      "status":  "PASSED",
+                      "durationSeconds":  7.35
+                  },
+                  {
+                      "name":  "Restore All Demo Projects (--locked-mode)",
+                      "status":  "PASSED",
+                      "durationSeconds":  9.82
+                  },
+                  {
+                      "name":  "Gate 2: NuGet Consumer Conformance Suite",
+                      "status":  "PASSED",
+                      "durationSeconds":  12.25
+                  },
+                  {
+                      "name":  "Gate 3: Demo.ControlPlane.Tests",
+                      "status":  "PASSED",
+                      "durationSeconds":  7.36
+                  },
+                  {
+                      "name":  "Gate 4: Demo.Crm.Tests (PulseCRM)",
+                      "status":  "PASSED",
+                      "durationSeconds":  7.39
+                  },
+                  {
+                      "name":  "Gate 5: Demo.Inventory.Tests (StockFlow)",
+                      "status":  "PASSED",
+                      "durationSeconds":  5.02
+                  },
+                  {
+                      "name":  "Gate 6: Live 3-Process Cross-Application E2E (Scenarios A-E)",
+                      "status":  "PASSED",
+                      "durationSeconds":  12.17
+                  }
+              ],
+    "completedAtUtc":  "2026-12-19T22:31:51.7493765+00:00",
+    "totalDurationSeconds":  62.09,
+    "overallStatus":  "PASSED"
+}

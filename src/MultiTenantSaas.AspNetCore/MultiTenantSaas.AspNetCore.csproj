@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>MultiTenantSaas.AspNetCore</RootNamespace>
+    <Description>ASP.NET Core middleware, identity extractors, trust enforcement, RFC 9457 ProblemDetails, and layered rate limiting for MultiTenantSaas.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+    <ProjectReference Include="..\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+    <ProjectReference Include="..\MultiTenantSaas.Observability\MultiTenantSaas.Observability.csproj" />
+  </ItemGroup>
+</Project>

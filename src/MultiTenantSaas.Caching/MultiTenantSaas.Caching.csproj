@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>MultiTenantSaas.Caching</RootNamespace>
+    <Description>Tenant-prefixed, versioned cache with explicit per-tenant entry-count and serialized-byte quotas and distributed invalidation.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+    <ProjectReference Include="..\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+</Project>

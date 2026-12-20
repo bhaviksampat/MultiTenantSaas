@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  Restored C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt001-invalid-1c1aef4422d74d71ae7cadf18d9c60ac\Consumer.csproj (in 174 ms).
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt001-invalid-1c1aef4422d74d71ae7cadf18d9c60ac\Consumer.cs(2,51): error MT001: Calling 'IgnoreQueryFilters()' may disable TenantFilter and leak cross-tenant data; use named filter disabling or an audited BypassGrant [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt001-invalid-1c1aef4422d74d71ae7cadf18d9c60ac\Consumer.csproj]
+
+Build FAILED.
+
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt001-invalid-1c1aef4422d74d71ae7cadf18d9c60ac\Consumer.cs(2,51): error MT001: Calling 'IgnoreQueryFilters()' may disable TenantFilter and leak cross-tenant data; use named filter disabling or an audited BypassGrant [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt001-invalid-1c1aef4422d74d71ae7cadf18d9c60ac\Consumer.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:01.48
+

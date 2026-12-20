@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MultiTenantSaas — Control Plane Operator Portal</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">MT</div>
+        <div>
+          <div class="brand-title">Control Plane</div>
+          <div class="brand-sub">NuGet 1.0.2-demo.1</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-tab="tenants">Tenants &amp; Lifecycle</button>
+        <button class="nav-btn" data-tab="audit">Audit Chain &amp; Integrity</button>
+        <button class="nav-btn" data-tab="outbox">Invalidation Outbox</button>
+        <button class="nav-btn" data-tab="bypass">Break-Glass Bypass</button>
+      </nav>
+
+      <div class="persona-box">
+        <div class="label">Active JWT Persona</div>
+        <select id="personaSelect">
+          <option value="control-plane-admin">control-plane-admin</option>
+          <option value="data-plane-member">data-plane-member (403 test)</option>
+        </select>
+        <button id="switchPersonaBtn" class="btn btn-sm btn-secondary">Mint &amp; Switch JWT</button>
+        <div id="personaStatus" class="muted small"></div>
+      </div>
+
+      <div class="fault-box">
+        <div class="label">Fault Injection</div>
+        <label class="toggle-row">
+          <input type="checkbox" id="toggleAuditOutage" />
+          <span>Simulate Audit Outage</span>
+        </label>
+        <label class="toggle-row">
+          <input type="checkbox" id="toggleDisableWebhook" />
+          <span>Disable Webhook Delivery</span>
+        </label>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Tenants &amp; Lifecycle</h1>
+          <p class="muted">Isolated operator deployment — transitions enforced exclusively by backend TenantLifecyclePolicy.</p>
+        </div>
+        <div class="topbar-actions">
+          <span id="chainBadge" class="badge badge-neutral">Chain: unchecked</span>
+          <button id="refreshBtn" class="btn btn-secondary">Refresh</button>
+        </div>
+      </header>
+
+      <div id="banner" class="banner hidden"></div>
+
+      <!-- TAB: TENANTS -->
+      <section id="tab-tenants" class="tab active">
+        <div class="card">
+          <div class="card-header">
+            <h2>Provision New Tenant</h2>
+          </div>
+          <form id="provisionForm" class="form-grid">
+            <input id="provSlug" placeholder="slug (e.g. bright-labs)" required />
+            <input id="provName" placeholder="Display Name" required />
+            <select id="provTier">
+              <option value="starter">starter</option>
+              <option value="pro" selected>pro</option>
+              <option value="enterprise">enterprise</option>
+            </select>
+            <select id="provIsolation">
+              <option value="SharedDatabase">SharedDatabase</option>
+              <option value="SchemaPerTenant">SchemaPerTenant</option>
+              <option value="DatabasePerTenant">DatabasePerTenant</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Provision Tenant</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Tenant Registry</h2>
+            <span class="muted small">Legal transitions come strictly from backend API.</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tenant</th>
+                  <th>Status</th>
+                  <th>Tier / Isolation</th>
+                  <th>Version</th>
+                  <th>Legal Next Transitions</th>
+                </tr>
+              </thead>
+              <tbody id="tenantsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: AUDIT -->
+      <section id="tab-audit" class="tab">
+        <div class="card">
+          <div class="card-header">
+            <h2>Tamper-Evident Audit Chain</h2>
+            <button id="verifyChainBtn" class="btn btn-primary">Verify Hash Chain</button>
+          </div>
+          <p class="muted small">Dev anchor uses a local file (not an independent trust boundary). Production replaces IAuditHeadAnchorProvider with immutable external storage.</p>
+          <pre id="verifyResult" class="json-box hidden"></pre>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Event</th>
+                  <th>Actor</th>
+                  <th>Outcome</th>
+                  <th>Reason</th>
+                  <th>Hash</th>
+                </tr>
+              </thead>
+              <tbody id="auditBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: OUTBOX -->
+      <section id="tab-outbox" class="tab">
+        <div class="card">
+          <div class="card-header">
+            <h2>Authenticated Invalidation Outbox (HMAC-SHA256)</h2>
+            <button id="processOutboxBtn" class="btn btn-primary">Process Due Now</button>
+          </div>
+          <p class="muted small">Webhook delivery is best-effort cache invalidation only — never the authorization boundary.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Event</th>
+                  <th>Target</th>
+                  <th>Status</th>
+                  <th>Attempts</th>
+                  <th>Last Error</th>
+                </tr>
+              </thead>
+              <tbody id="outboxBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: BYPASS -->
+      <section id="tab-bypass" class="tab">
+        <div class="card">
+          <div class="card-header">
+            <h2>Issue Break-Glass Bypass Grant</h2>
+          </div>
+          <p class="muted small">Requires explicit tenant scope, bounded duration (1–30 min), and non-empty reason. Never bypasses tenant identity conflict checks.</p>
+          <form id="bypassForm" class="form-grid">
+            <select id="bypassTenant" required></select>
+            <input id="bypassReason" placeholder="Mandatory justification reason" required />
+            <input id="bypassMinutes" type="number" min="1" max="30" value="10" required />
+            <button type="submit" class="btn btn-danger">Issue Scoped Grant</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Issued Grants</h2>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Grant ID</th>
+                  <th>Actor</th>
+                  <th>Reason</th>
+                  <th>Expires (UTC)</th>
+                  <th>Uses</th>
+                  <th>State / Actions</th>
+                </tr>
+              </thead>
+              <tbody id="bypassBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

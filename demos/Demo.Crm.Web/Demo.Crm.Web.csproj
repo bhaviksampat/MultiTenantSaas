@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>Demo.Crm.Web</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Strictly NuGet consumption from isolated local-feed (ZERO ProjectReference to src/) -->
+    <PackageReference Include="MultiTenantSaas.Abstractions" />
+    <PackageReference Include="MultiTenantSaas.Analyzers" PrivateAssets="all" />
+    <PackageReference Include="MultiTenantSaas.AspNetCore" />
+    <PackageReference Include="MultiTenantSaas.Caching" />
+    <PackageReference Include="MultiTenantSaas.Core" />
+    <PackageReference Include="MultiTenantSaas.EntityFrameworkCore" />
+    <PackageReference Include="MultiTenantSaas.Observability" />
+
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+  </ItemGroup>
+</Project>

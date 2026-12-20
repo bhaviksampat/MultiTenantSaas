@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>MultiTenantSaas.Abstractions</RootNamespace>
+    <Description>Lightweight, zero-dependency contracts for the MultiTenantSaas framework.</Description>
+  </PropertyGroup>
+</Project>

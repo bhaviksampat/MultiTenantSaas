@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>ConsumerConformanceTests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- ALL 9 MultiTenantSaas packages consumed strictly as NuGet packages (ZERO ProjectReference to src/) -->
+    <PackageReference Include="MultiTenantSaas.Abstractions" />
+    <PackageReference Include="MultiTenantSaas.Analyzers" PrivateAssets="all" />
+    <PackageReference Include="MultiTenantSaas.AspNetCore" />
+    <PackageReference Include="MultiTenantSaas.BackgroundJobs" />
+    <PackageReference Include="MultiTenantSaas.Caching" />
+    <PackageReference Include="MultiTenantSaas.ControlPlane" />
+    <PackageReference Include="MultiTenantSaas.Core" />
+    <PackageReference Include="MultiTenantSaas.EntityFrameworkCore" />
+    <PackageReference Include="MultiTenantSaas.Observability" />
+
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="coverlet.collector" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>

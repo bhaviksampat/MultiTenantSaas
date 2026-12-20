@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MultiTenantSaas.Abstractions/MultiTenantSaas.Abstractions.csproj" />
+    <Project Path="src/MultiTenantSaas.Analyzers/MultiTenantSaas.Analyzers.csproj" />
+    <Project Path="src/MultiTenantSaas.AspNetCore/MultiTenantSaas.AspNetCore.csproj" />
+    <Project Path="src/MultiTenantSaas.BackgroundJobs/MultiTenantSaas.BackgroundJobs.csproj" />
+    <Project Path="src/MultiTenantSaas.Caching/MultiTenantSaas.Caching.csproj" />
+    <Project Path="src/MultiTenantSaas.ControlPlane/MultiTenantSaas.ControlPlane.csproj" />
+    <Project Path="src/MultiTenantSaas.Core/MultiTenantSaas.Core.csproj" />
+    <Project Path="src/MultiTenantSaas.EntityFrameworkCore/MultiTenantSaas.EntityFrameworkCore.csproj" />
+    <Project Path="src/MultiTenantSaas.Observability/MultiTenantSaas.Observability.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/ControlPlane.Host/ControlPlane.Host.csproj" />
+    <Project Path="samples/Sample.Crm.Api/Sample.Crm.Api.csproj" />
+    <Project Path="samples/Sample.Inventory.Api/Sample.Inventory.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MultiTenantSaas.AnalyzerTests/MultiTenantSaas.AnalyzerTests.csproj" />
+    <Project Path="tests/MultiTenantSaas.ArchitectureTests/MultiTenantSaas.ArchitectureTests.csproj" />
+    <Project Path="tests/MultiTenantSaas.IntegrationTests/MultiTenantSaas.IntegrationTests.csproj" />
+    <Project Path="tests/MultiTenantSaas.IsolationTests/MultiTenantSaas.IsolationTests.csproj" />
+    <Project Path="tests/MultiTenantSaas.UnitTests/MultiTenantSaas.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/MultiTenantSaas.Benchmarks/MultiTenantSaas.Benchmarks.csproj" />
+  </Folder>
+</Solution>

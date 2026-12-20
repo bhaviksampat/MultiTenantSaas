@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>MultiTenantSaas.Benchmarks</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Caching\MultiTenantSaas.Caching.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="BenchmarkDotNet" />
+  </ItemGroup>
+</Project>

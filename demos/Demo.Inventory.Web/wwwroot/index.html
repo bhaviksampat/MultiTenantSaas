@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StockFlow — MultiTenantSaas Inventory Demo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">SF</div>
+        <div>
+          <div class="brand-title">StockFlow</div>
+          <div class="brand-sub">NuGet 1.0.2-demo.1</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-tab="dashboard">Dashboard</button>
+        <button class="nav-btn" data-tab="products">Products &amp; Bulk Ops</button>
+        <button class="nav-btn" data-tab="jobs">Durable Jobs</button>
+        <button class="nav-btn" data-tab="audit">Tenant Audit Log</button>
+      </nav>
+
+      <div class="persona-box">
+        <div class="label">Demo Persona (HS256 JWT)</div>
+        <select id="personaSelect">
+          <option value="alice@acme">alice@acme (Active / enterprise)</option>
+          <option value="bob@northstar">bob@northstar (Active / pro)</option>
+          <option value="zenith@readonly">zenith@readonly (ReadOnly)</option>
+          <option value="paused@suspended">paused@suspended (Suspended / 423)</option>
+          <option value="archived@co">archived@co (Archived / 403)</option>
+        </select>
+        <button id="loginBtn" class="btn btn-sm btn-primary">Mint &amp; Use JWT</button>
+        <div id="jwtMeta" class="small muted-light mono"></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Inventory Dashboard</h1>
+          <p class="muted">Warehouse operations reusing exact same MultiTenantSaas NuGet packages.</p>
+        </div>
+        <div class="context-strip">
+          <span id="ctxTenant" class="badge badge-neutral">Tenant: none</span>
+          <span id="ctxStatus" class="badge badge-neutral">Status: -</span>
+        </div>
+      </header>
+
+      <div id="banner" class="banner hidden"></div>
+
+      <section id="tab-dashboard" class="tab active">
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi-label">Warehouses</div><div id="kpiWh" class="kpi-value">-</div></div>
+          <div class="kpi"><div class="kpi-label">Total SKUs</div><div id="kpiSkus" class="kpi-value">-</div></div>
+          <div class="kpi"><div class="kpi-label">Low Stock</div><div id="kpiLow" class="kpi-value">-</div></div>
+          <div class="kpi"><div class="kpi-label">Inventory Value</div><div id="kpiVal" class="kpi-value">-</div></div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h2>Tenant Snapshot</h2></div>
+          <pre id="dashJson" class="json-box">Loading...</pre>
+        </div>
+      </section>
+
+      <section id="tab-products" class="tab">
+        <div class="card">
+          <div class="card-header">
+            <h2>Tenant-Scoped Bulk Operations</h2>
+            <div>
+              <button id="bulkRestockBtn" class="btn btn-primary">Bulk Restock (+10)</button>
+              <button id="bulkDeleteBtn" class="btn btn-danger">Bulk Delete Out-of-Stock</button>
+            </div>
+          </div>
+          <p class="muted small">Powered by ExecuteUpdateForTenantAsync &amp; ExecuteDeleteForTenantAsync — never touches other tenants.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>SKU</th><th>Name</th><th>Quantity</th><th>Unit Price</th></tr></thead>
+              <tbody id="productsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-jobs" class="tab">
+        <div class="card">
+          <div class="card-header">
+            <h2>Enqueue Durable TenantWorkItem&lt;RestockJobPayload&gt;</h2>
+            <div>
+              <button id="processJobsBtn" class="btn btn-secondary">Process Pending</button>
+              <button id="fanoutBtn" class="btn btn-primary">Run Fan-Out (All Tenants)</button>
+            </div>
+          </div>
+          <form id="jobForm" class="form-grid">
+            <input id="jobSku" value="ACME-100" placeholder="SKU" required />
+            <input id="jobDelta" type="number" value="15" required />
+            <input id="jobKey" placeholder="Idempotency Key" required />
+            <button type="submit" class="btn btn-primary">Enqueue Job</button>
+            <button type="button" id="replayKeyBtn" class="btn btn-secondary">Replay Last Key</button>
+          </form>
+          <pre id="jobActionOutput" class="json-box hidden"></pre>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><h2>Durable Jobs &amp; Serialized Envelopes</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Idempotency Key</th><th>Status</th><th>Attempts</th><th>Envelope Version</th><th>Last Error</th></tr></thead>
+              <tbody id="jobsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-audit" class="tab">
+        <div class="card">
+          <div class="card-header"><h2>Tenant Audit Log</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Event</th><th>Outcome</th><th>Detail</th><th>Time (UTC)</th></tr></thead>
+              <tbody id="auditBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

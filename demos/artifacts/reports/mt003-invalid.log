@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  Restored C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt003-invalid-42a6fd83f4904828bd2c408601d5a4e7\Consumer.csproj (in 171 ms).
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt003-invalid-42a6fd83f4904828bd2c408601d5a4e7\Consumer.cs(2,48): error MT003: 'ExecuteDeleteAsync' bypasses SaveChangesInterceptor; use ExecuteUpdateForTenantAsync / ExecuteDeleteForTenantAsync alongside DB RLS [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt003-invalid-42a6fd83f4904828bd2c408601d5a4e7\Consumer.csproj]
+
+Build FAILED.
+
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt003-invalid-42a6fd83f4904828bd2c408601d5a4e7\Consumer.cs(2,48): error MT003: 'ExecuteDeleteAsync' bypasses SaveChangesInterceptor; use ExecuteUpdateForTenantAsync / ExecuteDeleteForTenantAsync alongside DB RLS [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt003-invalid-42a6fd83f4904828bd2c408601d5a4e7\Consumer.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:01.47
+

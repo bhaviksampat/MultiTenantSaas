@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>ControlPlane.Host</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MultiTenantSaas.ControlPlane\MultiTenantSaas.ControlPlane.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+  </ItemGroup>
+</Project>

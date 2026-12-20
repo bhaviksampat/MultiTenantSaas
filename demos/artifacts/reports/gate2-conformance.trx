@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="d53e62d8-f94f-4732-9e63-9326b6f61e00" name="bhavi@DESKTOP-UGMJO8L 2026-12-20 04:01:10" runUser="DESKTOP-UGMJO8L\bhavi" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-20T04:01:10.9439105+05:30" queuing="2026-12-20T04:01:10.9439112+05:30" start="2026-12-20T04:01:08.9986709+05:30" finish="2026-12-20T04:01:19.7086641+05:30" />
+  <TestSettings name="default" id="db8313f3-cdc1-40c6-a3e8-16a9c1ed2b0b">
+    <Deployment runDeploymentRoot="bhavi_DESKTOP-UGMJO8L_2026-12-20_04_01_10" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="6437cbc4-849f-4e0a-a746-989e7fbd9821" testId="638447e8-d5e6-d712-db1d-598a2f30c414" testName="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT003&quot;, scenarioName: &quot;mt003-invalid&quot;, sourceCode: &quot;public interface IQuery { int ExecuteDeleteAsync()&quot;···, escalateInfoToError: False)" computerName="DESKTOP-UGMJO8L" duration="00:00:01.7234457" startTime="2026-12-20T04:01:17.9107595+05:30" endTime="2026-12-20T04:01:19.6347107+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6437cbc4-849f-4e0a-a746-989e7fbd9821" />
+    <UnitTestResult executionId="8d243e19-94f8-4db9-ac5d-66291b709bfd" testId="59584675-0646-bdda-6131-4aa7c81398c0" testName="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT002&quot;, scenarioName: &quot;mt002-invalid&quot;, sourceCode: &quot;public interface IMemoryCache {}\npublic class Bad&quot;···, escalateInfoToError: False)" computerName="DESKTOP-UGMJO8L" duration="00:00:01.7282166" startTime="2026-12-20T04:01:12.6787733+05:30" endTime="2026-12-20T04:01:14.4073177+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8d243e19-94f8-4db9-ac5d-66291b709bfd" />
+    <UnitTestResult executionId="a270e265-5b23-4c2a-8e5a-22ced0fa3899" testId="8bb49f14-6621-be3b-e265-07ff5ecc637e" testName="ConsumerConformanceTests.NuGetPackageConformanceTests.HttpPipelineConflictBeforeAuthZAndAuditFailClosedVerifiedViaNuGet" computerName="DESKTOP-UGMJO8L" duration="00:00:00.1656927" startTime="2026-12-20T04:01:10.0191678+05:30" endTime="2026-12-20T04:01:10.1852660+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a270e265-5b23-4c2a-8e5a-22ced0fa3899" />
+    <UnitTestResult executionId="dc0a6a3c-80e1-4360-925c-15f981a3c496" testId="533923d2-f0ed-3406-acdb-29abace53ac9" testName="ConsumerConformanceTests.NuGetPackageConformanceTests.Level2SqlServerLocalDbRlsVerifiedThroughNuGetPackage" computerName="DESKTOP-UGMJO8L" duration="00:00:00.3414402" startTime="2026-12-20T04:01:09.6574781+05:30" endTime="2026-12-20T04:01:09.9918330+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dc0a6a3c-80e1-4360-925c-15f981a3c496" />
+    <UnitTestResult executionId="48ce598b-ace5-486f-b7cd-ffaa62640b6e" testId="b0709adc-1695-1c29-b8f3-29c8fc55077b" testName="ConsumerConformanceTests.NuGetPackageConformanceTests.LifecycleMatrixAll64TransitionsMatchFrozenAdr006Spec" computerName="DESKTOP-UGMJO8L" duration="00:00:00.0173238" startTime="2026-12-20T04:01:09.6240849+05:30" endTime="2026-12-20T04:01:09.6478928+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="48ce598b-ace5-486f-b7cd-ffaa62640b6e" />
+    <UnitTestResult executionId="b9bd9947-771b-4619-8701-d16984f08506" testId="f328b491-9e07-21d4-fd2e-ae2ed6ec0cc5" testName="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.ValidConsumerPassesBuildWithZeroAnalyzerErrors" computerName="DESKTOP-UGMJO8L" duration="00:00:03.0497804" startTime="2026-12-20T04:01:09.6258695+05:30" endTime="2026-12-20T04:01:12.6784361+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b9bd9947-771b-4619-8701-d16984f08506" />
+    <UnitTestResult executionId="e192f5d1-1ad7-44ae-b4fc-5f9dcd166626" testId="c12944db-3524-13f9-f2c5-c0f9f903b77a" testName="ConsumerConformanceTests.NuGetPackageConformanceTests.ZeroProjectReferencesToSrcAcrossAllDemosProjects" computerName="DESKTOP-UGMJO8L" duration="00:00:00.0256633" startTime="2026-12-20T04:01:09.9931666+05:30" endTime="2026-12-20T04:01:10.0189643+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e192f5d1-1ad7-44ae-b4fc-5f9dcd166626" />
+    <UnitTestResult executionId="dd42cf5a-6111-4d84-9ad8-d8efc65aedd0" testId="d207174e-b839-32c7-0d8c-5bcf8dd116a3" testName="ConsumerConformanceTests.NuGetPackageConformanceTests.CacheQuotasHoldUnderConcurrentWritesWithoutCrossTenantReads" computerName="DESKTOP-UGMJO8L" duration="00:00:00.0136647" startTime="2026-12-20T04:01:11.1020646+05:30" endTime="2026-12-20T04:01:11.1158939+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd42cf5a-6111-4d84-9ad8-d8efc65aedd0" />
+    <UnitTestResult executionId="440d8921-2404-44a0-9230-ad65cc8ff951" testId="9ed82b25-8ba0-11d2-dfbf-7c96221289e2" testName="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT004&quot;, scenarioName: &quot;mt004-invalid&quot;, sourceCode: &quot;public interface IQuery { IQuery FromSqlRaw(string&quot;···, escalateInfoToError: True)" computerName="DESKTOP-UGMJO8L" duration="00:00:01.7672049" startTime="2026-12-20T04:01:14.4076071+05:30" endTime="2026-12-20T04:01:16.1749842+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="440d8921-2404-44a0-9230-ad65cc8ff951" />
+    <UnitTestResult executionId="f69361ea-1954-44b4-a05c-a8daceab9545" testId="b9dc76ab-b801-3224-136e-4c4212dbf873" testName="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT001&quot;, scenarioName: &quot;mt001-invalid&quot;, sourceCode: &quot;public interface IQuery { IQuery IgnoreQueryFilter&quot;···, escalateInfoToError: False)" computerName="DESKTOP-UGMJO8L" duration="00:00:01.7351001" startTime="2026-12-20T04:01:16.1752051+05:30" endTime="2026-12-20T04:01:17.9104303+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f69361ea-1954-44b4-a05c-a8daceab9545" />
+    <UnitTestResult executionId="7a11f8fa-fa57-4b10-992f-dc4576113e53" testId="c8a42476-7bf0-7276-65e9-eca2d0fda945" testName="ConsumerConformanceTests.NuGetPackageConformanceTests.SoftDeleteBlindSpotAllFiveRulesPassOnRealSqlite" computerName="DESKTOP-UGMJO8L" duration="00:00:00.9161760" startTime="2026-12-20T04:01:10.1854500+05:30" endTime="2026-12-20T04:01:11.1015790+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7a11f8fa-fa57-4b10-992f-dc4576113e53" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ConsumerConformanceTests.NuGetPackageConformanceTests.HttpPipelineConflictBeforeAuthZAndAuditFailClosedVerifiedViaNuGet" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="8bb49f14-6621-be3b-e265-07ff5ecc637e">
+      <Execution id="a270e265-5b23-4c2a-8e5a-22ced0fa3899" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetPackageConformanceTests" name="HttpPipelineConflictBeforeAuthZAndAuditFailClosedVerifiedViaNuGet" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT004&quot;, scenarioName: &quot;mt004-invalid&quot;, sourceCode: &quot;public interface IQuery { IQuery FromSqlRaw(string&quot;···, escalateInfoToError: True)" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="9ed82b25-8ba0-11d2-dfbf-7c96221289e2">
+      <Execution id="440d8921-2404-44a0-9230-ad65cc8ff951" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests" name="InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT002&quot;, scenarioName: &quot;mt002-invalid&quot;, sourceCode: &quot;public interface IMemoryCache {}\npublic class Bad&quot;···, escalateInfoToError: False)" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="59584675-0646-bdda-6131-4aa7c81398c0">
+      <Execution id="8d243e19-94f8-4db9-ac5d-66291b709bfd" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests" name="InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetPackageConformanceTests.SoftDeleteBlindSpotAllFiveRulesPassOnRealSqlite" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="c8a42476-7bf0-7276-65e9-eca2d0fda945">
+      <Execution id="7a11f8fa-fa57-4b10-992f-dc4576113e53" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetPackageConformanceTests" name="SoftDeleteBlindSpotAllFiveRulesPassOnRealSqlite" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetPackageConformanceTests.CacheQuotasHoldUnderConcurrentWritesWithoutCrossTenantReads" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="d207174e-b839-32c7-0d8c-5bcf8dd116a3">
+      <Execution id="dd42cf5a-6111-4d84-9ad8-d8efc65aedd0" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetPackageConformanceTests" name="CacheQuotasHoldUnderConcurrentWritesWithoutCrossTenantReads" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetPackageConformanceTests.ZeroProjectReferencesToSrcAcrossAllDemosProjects" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="c12944db-3524-13f9-f2c5-c0f9f903b77a">
+      <Execution id="e192f5d1-1ad7-44ae-b4fc-5f9dcd166626" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetPackageConformanceTests" name="ZeroProjectReferencesToSrcAcrossAllDemosProjects" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetPackageConformanceTests.LifecycleMatrixAll64TransitionsMatchFrozenAdr006Spec" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="b0709adc-1695-1c29-b8f3-29c8fc55077b">
+      <Execution id="48ce598b-ace5-486f-b7cd-ffaa62640b6e" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetPackageConformanceTests" name="LifecycleMatrixAll64TransitionsMatchFrozenAdr006Spec" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT003&quot;, scenarioName: &quot;mt003-invalid&quot;, sourceCode: &quot;public interface IQuery { int ExecuteDeleteAsync()&quot;···, escalateInfoToError: False)" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="638447e8-d5e6-d712-db1d-598a2f30c414">
+      <Execution id="6437cbc4-849f-4e0a-a746-989e7fbd9821" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests" name="InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic(expectedDiagnosticId: &quot;MT001&quot;, scenarioName: &quot;mt001-invalid&quot;, sourceCode: &quot;public interface IQuery { IQuery IgnoreQueryFilter&quot;···, escalateInfoToError: False)" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="b9dc76ab-b801-3224-136e-4c4212dbf873">
+      <Execution id="f69361ea-1954-44b4-a05c-a8daceab9545" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests" name="InvalidConsumerFailsBuildWithExpectedAnalyzerDiagnostic" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetPackageConformanceTests.Level2SqlServerLocalDbRlsVerifiedThroughNuGetPackage" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="533923d2-f0ed-3406-acdb-29abace53ac9">
+      <Execution id="dc0a6a3c-80e1-4360-925c-15f981a3c496" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetPackageConformanceTests" name="Level2SqlServerLocalDbRlsVerifiedThroughNuGetPackage" />
+    </UnitTest>
+    <UnitTest name="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests.ValidConsumerPassesBuildWithZeroAnalyzerErrors" storage="c:\projects\multitenantsaas\demos\consumerconformancetests\bin\debug\net10.0\consumerconformancetests.dll" id="f328b491-9e07-21d4-fd2e-ae2ed6ec0cc5">
+      <Execution id="b9bd9947-771b-4619-8701-d16984f08506" />
+      <TestMethod codeBase="C:\Projects\MultiTenantSaas\demos\ConsumerConformanceTests\bin\Debug\net10.0\ConsumerConformanceTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ConsumerConformanceTests.NuGetAnalyzerEnforcementTests" name="ValidConsumerPassesBuildWithZeroAnalyzerErrors" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="638447e8-d5e6-d712-db1d-598a2f30c414" executionId="6437cbc4-849f-4e0a-a746-989e7fbd9821" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="59584675-0646-bdda-6131-4aa7c81398c0" executionId="8d243e19-94f8-4db9-ac5d-66291b709bfd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8bb49f14-6621-be3b-e265-07ff5ecc637e" executionId="a270e265-5b23-4c2a-8e5a-22ced0fa3899" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="533923d2-f0ed-3406-acdb-29abace53ac9" executionId="dc0a6a3c-80e1-4360-925c-15f981a3c496" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b0709adc-1695-1c29-b8f3-29c8fc55077b" executionId="48ce598b-ace5-486f-b7cd-ffaa62640b6e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f328b491-9e07-21d4-fd2e-ae2ed6ec0cc5" executionId="b9bd9947-771b-4619-8701-d16984f08506" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c12944db-3524-13f9-f2c5-c0f9f903b77a" executionId="e192f5d1-1ad7-44ae-b4fc-5f9dcd166626" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d207174e-b839-32c7-0d8c-5bcf8dd116a3" executionId="dd42cf5a-6111-4d84-9ad8-d8efc65aedd0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9ed82b25-8ba0-11d2-dfbf-7c96221289e2" executionId="440d8921-2404-44a0-9230-ad65cc8ff951" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b9dc76ab-b801-3224-136e-4c4212dbf873" executionId="f69361ea-1954-44b4-a05c-a8daceab9545" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c8a42476-7bf0-7276-65e9-eca2d0fda945" executionId="7a11f8fa-fa57-4b10-992f-dc4576113e53" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="11" executed="11" passed="11" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:00.08]   Discovering: ConsumerConformanceTests&#xD;
+[xUnit.net 00:00:00.14]   Discovered:  ConsumerConformanceTests&#xD;
+[xUnit.net 00:00:00.16]   Starting:    ConsumerConformanceTests&#xD;
+[xUnit.net 00:00:10.20]   Finished:    ConsumerConformanceTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

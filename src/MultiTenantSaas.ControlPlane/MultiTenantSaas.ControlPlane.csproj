@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>MultiTenantSaas.ControlPlane</RootNamespace>
+    <Description>Optional, independently deployable Control Plane module: tenant provisioning saga with idempotency, locking, retries, compensation, feature gates, and quotas.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+    <ProjectReference Include="..\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+  </ItemGroup>
+</Project>

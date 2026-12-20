@@ -1,0 +1,324 @@
+﻿{
+    "generatedAtUtc":  "2026-12-19T22:21:04.6802393+00:00",
+    "feedVersion":  "1.0.2-demo.1",
+    "sourceCommitSha":  "untracked-local-tree",
+    "packageCount":  9,
+    "srcProjectReferencesInDemos":  0,
+    "packages":  [
+                     {
+                         "id":  "MultiTenantSaas.Abstractions",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.Abstractions.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  24766,
+                         "sha256":  "929c4950a8a6430793d65f9fc88610799add5f39dca54bd2ae2b5ee79ace2c00",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.Analyzers",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.Analyzers.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  6194,
+                         "sha256":  "399c3345b4d24c5c0b71d7832d1d049f21b63e2cbeba28d1617da08f5e3e37d6",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+
+                                              ],
+                         "dependencies":  [
+
+                                          ],
+                         "analyzerAssets":  [
+                                                "analyzers/dotnet/cs/MultiTenantSaas.Analyzers.dll"
+                                            ],
+                         "analyzerCompatibility":  "netstandard2.0 / Roslyn 4.14+"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.AspNetCore",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.AspNetCore.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  25597,
+                         "sha256":  "31728194b50d98df2a864428ad2b8bd3ec2548fe1e91e0ee5b739eb98a9c2df3",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+                                              {
+                                                  "id":  "MultiTenantSaas.Abstractions",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "MultiTenantSaas.Core",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "MultiTenantSaas.Observability",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              }
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.BackgroundJobs",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.BackgroundJobs.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  11512,
+                         "sha256":  "2352684ce7fa572fff26370c2def0c68861eccca2921be2a26d3305aba4e493e",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+                                              {
+                                                  "id":  "MultiTenantSaas.Abstractions",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "MultiTenantSaas.Core",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Options",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              }
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.Caching",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.Caching.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  11736,
+                         "sha256":  "4de536a135ad5fe0a821a64c2221054a3b0b34c37ef0774e6b7b9c7eae3b4ca6",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+                                              {
+                                                  "id":  "MultiTenantSaas.Abstractions",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "MultiTenantSaas.Core",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Options",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              }
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.ControlPlane",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.ControlPlane.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  22222,
+                         "sha256":  "295bf5f88987d8f6e22a39431d737e402cfcc29619b7babadbf8244417defd2a",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+                                              {
+                                                  "id":  "MultiTenantSaas.Abstractions",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "MultiTenantSaas.Core",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              }
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.Core",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.Core.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  21080,
+                         "sha256":  "01e8e1eb55b1ec93eb2f1e87b3171c13b4b14e10eaf205cc16da16032f54134f",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+                                              {
+                                                  "id":  "MultiTenantSaas.Abstractions",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Options",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              }
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.EntityFrameworkCore",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.EntityFrameworkCore.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  29954,
+                         "sha256":  "c9f3cc409149a86e203cc2ad8db57c6907dae765f0af48bffc1a7cd9b9baa1cd",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+                                              {
+                                                  "id":  "MultiTenantSaas.Abstractions",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "MultiTenantSaas.Core",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.EntityFrameworkCore",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.EntityFrameworkCore.Relational",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.DependencyInjection",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Options",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              }
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     },
+                     {
+                         "id":  "MultiTenantSaas.Observability",
+                         "version":  "1.0.2-demo.1",
+                         "fileName":  "MultiTenantSaas.Observability.1.0.2-demo.1.nupkg",
+                         "sizeBytes":  6214,
+                         "sha256":  "203c1356ff63f9fcfdc61fc337f16f877d2311d54ed26fd8a3200293baaf87f2",
+                         "sourceCommitSha":  "untracked-local-tree",
+                         "targetFrameworks":  [
+                                                  "net10.0net10.0"
+                                              ],
+                         "dependencies":  [
+                                              {
+                                                  "id":  "MultiTenantSaas.Abstractions",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "MultiTenantSaas.Core",
+                                                  "version":  "1.0.2-demo.1",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              },
+                                              {
+                                                  "id":  "Microsoft.Extensions.Options",
+                                                  "version":  "10.0.0",
+                                                  "targetFramework":  "net10.0"
+                                              }
+                                          ],
+                         "analyzerAssets":  [
+
+                                            ],
+                         "analyzerCompatibility":  "n/a"
+                     }
+                 ]
+}

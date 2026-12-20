@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>MultiTenantSaas.Core</RootNamespace>
+    <Description>Modular runtime engine for MultiTenantSaas (context lifecycle, resolution, authorization, metadata caching, lifecycle, auditing).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="MultiTenantSaas.UnitTests" />
+  </ItemGroup>
+</Project>

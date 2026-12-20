@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  Restored C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt002-invalid-791cf2267c61416aafea7040508f6b90\Consumer.csproj (in 163 ms).
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt002-invalid-791cf2267c61416aafea7040508f6b90\Consumer.cs(2,27): error MT002: Direct usage of 'IMemoryCache' risks cross-tenant cache collisions and bypasses per-tenant quotas; inject ITenantCache instead [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt002-invalid-791cf2267c61416aafea7040508f6b90\Consumer.csproj]
+
+Build FAILED.
+
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt002-invalid-791cf2267c61416aafea7040508f6b90\Consumer.cs(2,27): error MT002: Direct usage of 'IMemoryCache' risks cross-tenant cache collisions and bypasses per-tenant quotas; inject ITenantCache instead [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt002-invalid-791cf2267c61416aafea7040508f6b90\Consumer.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:01.47
+

@@ -1,0 +1,32 @@
+﻿[2026-12-19T22:31:42.4986109+00:00] READY: ControlPlane at http://127.0.0.1:5100 (PID 13284)
+[2026-12-19T22:31:42.6118240+00:00] READY: PulseCRM at http://127.0.0.1:5200 (PID 33208)
+[2026-12-19T22:31:42.7216587+00:00] READY: StockFlow at http://127.0.0.1:5300 (PID 47060)
+[2026-12-19T22:31:42.9879015+00:00] --- Scenario A: Real Cross-Process Lifecycle Sync (Active -> ReadOnly) ---
+[2026-12-19T22:31:43.3468631+00:00] PASS: CRM allows write while Acme is Active (v1) (201)
+[2026-12-19T22:31:43.4834250+00:00] PASS: ControlPlane transitioned acme-corp Active -> ReadOnly (v2) (200)
+[2026-12-19T22:31:43.9975439+00:00] PASS: Both CRM and StockFlow received HMAC-signed invalidation webhook (Delivered) (2)
+[2026-12-19T22:31:44.0410363+00:00] PASS: CRM rejects write after ReadOnly webhook sync (403) (403)
+[2026-12-19T22:31:44.2047995+00:00] PASS: StockFlow rejects bulk restock after ReadOnly webhook sync (403) (403)
+[2026-12-19T22:31:44.2789334+00:00] PASS: ControlPlane transitioned acme-corp ReadOnly -> Active (v3) (200)
+[2026-12-19T22:31:44.6384188+00:00] --- Scenario B: Real Webhook Outage (Fail Closed Across 3 Processes) ---
+[2026-12-19T22:31:44.8344849+00:00] PASS: StockFlow durably enqueued restock job while Active (v3) (201)
+[2026-12-19T22:31:44.9024966+00:00] PASS: ControlPlane suspended acme-corp (v4) with webhooks DISABLED (200)
+[2026-12-19T22:31:44.9625433+00:00] PASS: CRM rejects write via live authoritative ControlPlane check (423 Locked) (423)
+[2026-12-19T22:31:45.2949679+00:00] PASS: StockFlow rejects queued job via live authoritative check (SkippedSuspended) (SkippedSuspended)
+[2026-12-19T22:31:45.2978892+00:00] --- Scenario C: Webhook Replay Rejection ---
+[2026-12-19T22:31:45.3954350+00:00] PASS: CRM accepts 1st signed webhook (200)
+[2026-12-19T22:31:45.4382485+00:00] PASS: CRM rejects replayed nonce (401) (401)
+[2026-12-19T22:31:45.4847537+00:00] PASS: StockFlow accepts 1st signed webhook (200)
+[2026-12-19T22:31:45.5222162+00:00] PASS: StockFlow rejects replayed nonce (401) (401)
+[2026-12-19T22:31:45.5244289+00:00] --- Scenario D: Cross-Tenant Isolation ---
+[2026-12-19T22:31:45.6384388+00:00] PASS: Northstar CRM sees zero Acme data
+[2026-12-19T22:31:45.7038908+00:00] PASS: Northstar Inventory sees zero Acme data
+[2026-12-19T22:31:45.7211655+00:00] PASS: Multi-tenant user header spoof rejected (403) (403)
+[2026-12-19T22:31:45.7325501+00:00] --- Scenario E: Full 3-Process Restart & Recovery ---
+[2026-12-19T22:31:50.4723010+00:00] READY: ControlPlane at http://127.0.0.1:5100 (PID 32472)
+[2026-12-19T22:31:50.4984724+00:00] READY: PulseCRM at http://127.0.0.1:5200 (PID 33384)
+[2026-12-19T22:31:50.6274037+00:00] READY: StockFlow at http://127.0.0.1:5300 (PID 24188)
+[2026-12-19T22:31:50.9056162+00:00] PASS: ControlPlane Suspended state survived full restart (Suspended)
+[2026-12-19T22:31:50.9490013+00:00] PASS: ControlPlane audit chain INTACT across full restart (True)
+[2026-12-19T22:31:51.0526610+00:00] PASS: StockFlow still blocks Suspended Acme after restart (423) (423)
+[2026-12-19T22:31:51.0543216+00:00] ALL GATE 6 CROSS-PROCESS SCENARIOS PASSED (A, B, C, D, E)!

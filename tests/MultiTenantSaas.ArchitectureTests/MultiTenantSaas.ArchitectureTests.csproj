@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.AspNetCore\MultiTenantSaas.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.BackgroundJobs\MultiTenantSaas.BackgroundJobs.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Caching\MultiTenantSaas.Caching.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.ControlPlane\MultiTenantSaas.ControlPlane.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.EntityFrameworkCore\MultiTenantSaas.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Observability\MultiTenantSaas.Observability.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="NetArchTest.Rules" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="coverlet.collector" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>

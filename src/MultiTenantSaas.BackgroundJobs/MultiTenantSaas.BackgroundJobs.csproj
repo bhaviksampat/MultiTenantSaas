@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>MultiTenantSaas.BackgroundJobs</RootNamespace>
+    <Description>Explicit TenantWorkItem envelope serialization, idempotent processing, fresh-scope context rehydration, and per-tenant fan-out scheduler.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MultiTenantSaas.Abstractions\MultiTenantSaas.Abstractions.csproj" />
+    <ProjectReference Include="..\MultiTenantSaas.Core\MultiTenantSaas.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+</Project>

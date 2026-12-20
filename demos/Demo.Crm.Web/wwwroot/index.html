@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PulseCRM — MultiTenantSaas Consumer Demo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">PC</div>
+        <div>
+          <div class="brand-title">PulseCRM</div>
+          <div class="brand-sub">NuGet 1.0.2-demo.1</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-tab="dashboard">Dashboard</button>
+        <button class="nav-btn" data-tab="accounts">Accounts</button>
+        <button class="nav-btn" data-tab="deals">Deals</button>
+        <button class="nav-btn" data-tab="security">Security Lab</button>
+        <button class="nav-btn" data-tab="telemetry">Cache &amp; Telemetry</button>
+      </nav>
+
+      <div class="persona-box">
+        <div class="label">Demo Persona (Real HS256 JWT)</div>
+        <select id="personaSelect">
+          <option value="alice@acme">alice@acme (Active / enterprise)</option>
+          <option value="bob@northstar">bob@northstar (Active / pro)</option>
+          <option value="maya@acme">maya@acme (Multi-tenant: Acme selected)</option>
+          <option value="maya@northstar">maya@northstar (Multi-tenant: Northstar selected)</option>
+          <option value="zenith@readonly">zenith@readonly (ReadOnly)</option>
+          <option value="paused@suspended">paused@suspended (Suspended / 423)</option>
+          <option value="archived@co">archived@co (Archived / 403)</option>
+          <option value="ops@platform">ops@platform (No implicit access)</option>
+          <option value="forged@northstar">forged@northstar (Forged claim)</option>
+          <option value="expired@acme">expired@acme (Expired / 401)</option>
+        </select>
+        <button id="loginBtn" class="btn btn-sm btn-primary">Mint &amp; Use JWT</button>
+        <div id="jwtMeta" class="small muted-light mono"></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">CRM Dashboard</h1>
+          <p class="muted">Ordinary CRM entities isolated strictly by MultiTenantSaas NuGet packages.</p>
+        </div>
+        <div class="context-strip">
+          <span id="ctxTenant" class="badge badge-neutral">Tenant: none</span>
+          <span id="ctxStatus" class="badge badge-neutral">Status: -</span>
+          <span id="ctxTier" class="badge badge-neutral">Tier: -</span>
+        </div>
+      </header>
+
+      <div id="banner" class="banner hidden"></div>
+
+      <!-- DASHBOARD -->
+      <section id="tab-dashboard" class="tab active">
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi-label">Accounts</div><div id="kpiAccounts" class="kpi-value">-</div></div>
+          <div class="kpi"><div class="kpi-label">Open Deals</div><div id="kpiDeals" class="kpi-value">-</div></div>
+          <div class="kpi"><div class="kpi-label">Pipeline Value</div><div id="kpiPipeline" class="kpi-value">-</div></div>
+          <div class="kpi"><div class="kpi-label">Cache Usage</div><div id="kpiCache" class="kpi-value">-</div></div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h2>Active Tenant Snapshot</h2></div>
+          <pre id="dashboardJson" class="json-box">Loading...</pre>
+        </div>
+      </section>
+
+      <!-- ACCOUNTS -->
+      <section id="tab-accounts" class="tab">
+        <div class="card">
+          <div class="card-header">
+            <h2>New Account</h2>
+            <button id="bulkArchiveBtn" class="btn btn-secondary">Bulk Archive Active (ExecuteUpdateForTenantAsync)</button>
+          </div>
+          <form id="accountForm" class="form-grid">
+            <input id="accName" placeholder="Account Name" required />
+            <input id="accIndustry" placeholder="Industry" required />
+            <input id="accRevenue" type="number" step="1000" placeholder="Annual Revenue" value="250000" required />
+            <button type="submit" class="btn btn-primary">Create Account</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Accounts</h2>
+            <label class="inline-toggle">
+              <input type="checkbox" id="includeDeletedToggle" />
+              <span>Include Soft-Deleted (Named Filter)</span>
+            </label>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Name</th><th>Industry</th><th>Revenue</th><th>Status</th><th>Deleted</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="accountsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEALS -->
+      <section id="tab-deals" class="tab">
+        <div class="card">
+          <div class="card-header"><h2>New Deal</h2></div>
+          <form id="dealForm" class="form-grid">
+            <select id="dealAccount" required></select>
+            <input id="dealTitle" placeholder="Deal Title" required />
+            <input id="dealAmount" type="number" step="100" placeholder="Amount" value="50000" required />
+            <input id="dealStage" placeholder="Stage" value="Qualification" required />
+            <button type="submit" class="btn btn-primary">Create Deal</button>
+          </form>
+        </div>
+        <div class="card">
+          <div class="card-header"><h2>Deals Pipeline</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Title</th><th>Stage</th><th>Amount</th><th>Created</th></tr></thead>
+              <tbody id="dealsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECURITY LAB -->
+      <section id="tab-security" class="tab">
+        <div class="card">
+          <div class="card-header"><h2>Interactive Security Lab (Real API Calls)</h2></div>
+          <p class="muted small">Every button issues a real HTTP request and displays actual status code, ProblemDetails, and headers.</p>
+          <div class="lab-grid">
+            <button class="btn btn-danger lab-btn" data-scenario="spoof-header">Spoof X-Tenant-Id (northstar-io)</button>
+            <button class="btn btn-danger lab-btn" data-scenario="malformed-header">Malformed Header (admin)</button>
+            <button class="btn btn-danger lab-btn" data-scenario="missing-tenant">Missing Tenant Identity</button>
+            <button class="btn btn-danger lab-btn" data-scenario="forged-claim">Forged Membership Claim</button>
+            <button class="btn btn-danger lab-btn" data-scenario="expired-jwt">Expired JWT (401)</button>
+            <button class="btn btn-danger lab-btn" data-scenario="platform-admin">Platform Admin w/o Bypass</button>
+            <button class="btn btn-danger lab-btn" data-scenario="cache-flood">Flood Cache Quota (429)</button>
+            <button class="btn btn-danger lab-btn" data-scenario="rate-burst">Burst Rate Limiter</button>
+          </div>
+          <pre id="labOutput" class="json-box">Run a scenario above to inspect the live response.</pre>
+        </div>
+      </section>
+
+      <!-- TELEMETRY & CACHE -->
+      <section id="tab-telemetry" class="tab">
+        <div class="card">
+          <div class="card-header">
+            <h2>Tenant Cache Inspector</h2>
+            <div>
+              <button id="refreshCacheBtn" class="btn btn-secondary">Refresh</button>
+              <button id="invalidateCacheBtn" class="btn btn-danger">Invalidate Tenant Cache</button>
+            </div>
+          </div>
+          <pre id="cacheOutput" class="json-box">Loading...</pre>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h2>OpenTelemetry Cardinality Proof</h2>
+            <button id="refreshTelemetryBtn" class="btn btn-secondary">Refresh</button>
+          </div>
+          <pre id="telemetryOutput" class="json-box">Loading...</pre>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

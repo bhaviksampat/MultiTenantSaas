@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>Sample.Crm.Api</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MultiTenantSaas.AspNetCore\MultiTenantSaas.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Caching\MultiTenantSaas.Caching.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.EntityFrameworkCore\MultiTenantSaas.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="..\..\src\MultiTenantSaas.Observability\MultiTenantSaas.Observability.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+  </ItemGroup>
+</Project>

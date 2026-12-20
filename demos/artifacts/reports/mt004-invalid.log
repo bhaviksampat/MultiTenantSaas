@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  Restored C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt004-invalid-eb2b181bac7542dda81cddfaa8f68a1a\Consumer.csproj (in 168 ms).
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt004-invalid-eb2b181bac7542dda81cddfaa8f68a1a\Consumer.cs(2,51): error MT004: 'FromSqlRaw' bypasses EF Core query filters; ensure SQL Server RLS SESSION_CONTEXT or documented provider isolation covers this query [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt004-invalid-eb2b181bac7542dda81cddfaa8f68a1a\Consumer.csproj]
+
+Build FAILED.
+
+C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt004-invalid-eb2b181bac7542dda81cddfaa8f68a1a\Consumer.cs(2,51): error MT004: 'FromSqlRaw' bypasses EF Core query filters; ensure SQL Server RLS SESSION_CONTEXT or documented provider isolation covers this query [C:\Users\bhavi\AppData\Local\Temp\mt-conformance-mt004-invalid-eb2b181bac7542dda81cddfaa8f68a1a\Consumer.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:01.52
+
