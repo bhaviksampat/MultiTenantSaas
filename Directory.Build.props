@@ -15,6 +15,7 @@
     <Copyright>Copyright (c) 2026 Bhavik</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageTags>multitenant;saas;dotnet;dotnet10;aspnetcore;efcore;rls;roslyn;architecture</PackageTags>
+    <PackageIcon>icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryType>git</RepositoryType>
     <RepositoryUrl>https://github.com/bhaviksampat/MultiTenantSaas</RepositoryUrl>
@@ -22,5 +23,6 @@
   </PropertyGroup>
   <ItemGroup Condition="'$(IsPackable)' != 'false' And '$(IsTestProject)' != 'true'">
     <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" Visible="false" />
+    <None Include="$(MSBuildThisFileDirectory)assets\icon.png" Pack="true" PackagePath="\" Visible="false" />
   </ItemGroup>
 </Project>
